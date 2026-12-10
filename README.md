@@ -109,9 +109,9 @@ new section
 
 <!--START_SECTION:activity-->
 
-1. 🎉 Merged PR [#3](https://github.com/isubroto/swoopdl/pull/3) in [isubroto/swoopdl](https://github.com/isubroto/swoopdl)
-2. 💪 Opened PR [#3](https://github.com/isubroto/swoopdl/pull/3) in [isubroto/swoopdl](https://github.com/isubroto/swoopdl)
-3. 🎉 Merged PR [#2](https://github.com/isubroto/swoopdl/pull/2) in [isubroto/swoopdl](https://github.com/isubroto/swoopdl)
-4. 💪 Opened PR [#2](https://github.com/isubroto/swoopdl/pull/2) in [isubroto/swoopdl](https://github.com/isubroto/swoopdl)
-5. 🎉 Merged PR [#1](https://github.com/isubroto/swoopdl/pull/1) in [isubroto/swoopdl](https://github.com/isubroto/swoopdl)
+1. 💪 Opened PR [#502775](https://github.com/microsoft/winget-pkgs/pull/502775) in [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs)
+2. ℹ️ Labeled issue [#17572](https://github.com/gitbutlerapp/gitbutler/issues/17572) in [gitbutlerapp/gitbutler](https://github.com/gitbutlerapp/gitbutler)
+3. ❗ Opened issue [#17572](https://github.com/gitbutlerapp/gitbutler/issues/17572) in [gitbutlerapp/gitbutler](https://github.com/gitbutlerapp/gitbutler)
+4. 🎉 Merged PR [#4](https://github.com/isubroto/swoopdl/pull/4) in [isubroto/swoopdl](https://github.com/isubroto/swoopdl)
+5. 💪 Opened PR [#4](https://github.com/isubroto/swoopdl/pull/4) in [isubroto/swoopdl](https://github.com/isubroto/swoopdl)
 <!--END_SECTION:activity-->
