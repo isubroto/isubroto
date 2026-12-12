@@ -109,9 +109,9 @@ new section
 
 <!--START_SECTION:activity-->
 
-1. 💪 Opened PR [#502775](https://github.com/microsoft/winget-pkgs/pull/502775) in [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs)
-2. ℹ️ Labeled issue [#17572](https://github.com/gitbutlerapp/gitbutler/issues/17572) in [gitbutlerapp/gitbutler](https://github.com/gitbutlerapp/gitbutler)
-3. ❗ Opened issue [#17572](https://github.com/gitbutlerapp/gitbutler/issues/17572) in [gitbutlerapp/gitbutler](https://github.com/gitbutlerapp/gitbutler)
-4. 🎉 Merged PR [#4](https://github.com/isubroto/swoopdl/pull/4) in [isubroto/swoopdl](https://github.com/isubroto/swoopdl)
-5. 💪 Opened PR [#4](https://github.com/isubroto/swoopdl/pull/4) in [isubroto/swoopdl](https://github.com/isubroto/swoopdl)
+1. 🎉 Merged PR [#12](https://github.com/isubroto/datekit/pull/12) in [isubroto/datekit](https://github.com/isubroto/datekit)
+2. 💪 Opened PR [#12](https://github.com/isubroto/datekit/pull/12) in [isubroto/datekit](https://github.com/isubroto/datekit)
+3. 🎉 Merged PR [#10](https://github.com/isubroto/datekit/pull/10) in [isubroto/datekit](https://github.com/isubroto/datekit)
+4. 💪 Opened PR [#10](https://github.com/isubroto/datekit/pull/10) in [isubroto/datekit](https://github.com/isubroto/datekit)
+5. 🎉 Merged PR [#9](https://github.com/isubroto/datekit/pull/9) in [isubroto/datekit](https://github.com/isubroto/datekit)
 <!--END_SECTION:activity-->
