@@ -109,9 +109,9 @@ new section
 
 <!--START_SECTION:activity-->
 
-1. ❌ Closed PR [#506526](https://github.com/microsoft/winget-pkgs/pull/506526) in [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs)
-2. 💪 Opened PR [#520969](https://github.com/microsoft/winget-pkgs/pull/520969) in [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs)
-3. 🎉 Merged PR [#12](https://github.com/isubroto/swoopdl/pull/12) in [isubroto/swoopdl](https://github.com/isubroto/swoopdl)
-4. 💪 Opened PR [#12](https://github.com/isubroto/swoopdl/pull/12) in [isubroto/swoopdl](https://github.com/isubroto/swoopdl)
-5. 🎉 Merged PR [#11](https://github.com/isubroto/swoopdl/pull/11) in [isubroto/swoopdl](https://github.com/isubroto/swoopdl)
+1. 🗣 Commented on [#520969](https://github.com/microsoft/winget-pkgs/pull/520969#issuecomment-8300965003) in [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs)
+2. ❌ Closed PR [#506526](https://github.com/microsoft/winget-pkgs/pull/506526) in [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs)
+3. 💪 Opened PR [#520969](https://github.com/microsoft/winget-pkgs/pull/520969) in [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs)
+4. 🎉 Merged PR [#12](https://github.com/isubroto/swoopdl/pull/12) in [isubroto/swoopdl](https://github.com/isubroto/swoopdl)
+5. 💪 Opened PR [#12](https://github.com/isubroto/swoopdl/pull/12) in [isubroto/swoopdl](https://github.com/isubroto/swoopdl)
 <!--END_SECTION:activity-->
